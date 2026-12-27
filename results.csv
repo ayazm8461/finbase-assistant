@@ -1,0 +1,37 @@
+﻿question,expected_pdf,rank,passed,answer
+What is the minimum fixed deposit amount?,1,1,True,"The minimum deposit amount for a digital Fixed Deposit is ₹1,000 [3]."
+What is the senior citizen FD rate for 1 year?,1,1,True,"For a 1-year Fixed Deposit, the senior citizen interest rate is 8.00% p.a. [1, 2]."
+What is the penalty for breaking an FD early?,1,1,True,"A penalty of 1.00% is deducted from the contracted interest rate applicable for the period the Fixed Deposit actually remained open [1]. If a Fixed Deposit is closed prematurely within 7 days from the booking date, zero interest is payable under RBI regulations [1]."
+What is the minimum SIP amount?,1,1,True,"The minimum amount required to start a Mutual Fund Systematic Investment Plan (SIP) is as low as ₹100 per month [1, 2]."
+How much money can I send by UPI in a day?,2,1,True,"You can send up to ₹1,00,000 per calendar day across peer-to-peer (P2P) transfers [1], or a maximum of 20 outbound transactions per rolling 24-hour window [2, 3]. Additionally, if you link a new bank account or reset your UPI PIN, outward UPI payments are restricted to a maximum cumulative limit of ₹5,000 for the initial 24 hours following the PIN reset, after which the full ₹1,00,000 daily limit automatically unlocks [1]."
+What is the UPI limit just after resetting my PIN?,2,1,True,"During the first 24 hours after resetting your PIN, outward UPI payments are restricted to a maximum cumulative limit of ₹5,000 [1, 2]."
+When is a failed UPI payment returned?,2,1,True,"Failed UPI debits are automatically credited back within T+2 business days under RBI and NPCI guidelines [1]. For UPI payments failing with response code U69, auto-reversal initiates within T+2 days if debited [2]."
+What compensation do I get if a UPI reversal is late?,2,1,True,"If a failed transaction refund/reversal is delayed beyond the T+2 business days window, FinBase compensates you ₹100 per calendar day of delay directly into your account [1, 2]. For P2P UPI Failed Debit, the customer compensation if delayed is ₹100 per day beyond T+2 [3]."
+What cashback does the Neo credit card give?,3,1,True,The FinBase Neo Credit Card provides a flat 1.0% unlimited cashback on all eligible retail POS and online e-commerce transactions [1].
+What is the annual fee of the Neo credit card?,3,1,True,"The annual fee for the FinBase Neo credit card is zero (it is 100% Lifetime Free with zero renewal fees) [1], [4]."
+How is the minimum amount due calculated on the credit card?,3,1,True,"The Minimum Amount Due (MAD) is calculated as 5% of the total outstanding balance or ₹250 (whichever is greater / higher), plus all applicable taxes, EMI installments, and past overdue amounts / overdue amounts from prior cycles [1, 2]."
+Do I need to keep a minimum balance in the savings account?,4,1,True,"The FinBase Digital Savings Account is a 100% zero-balance account with no Minimum Average Balance (MAB) requirement [1, 2]. There is also zero penalty for maintaining a zero balance [1, 2]."
+What interest do I get on a savings balance below 1 lakh?,4,1,True,"For an account balance up to ₹1,00,000, the annual interest rate is 3.50% p.a., calculated on the daily ledger closing balance [2, 3]."
+What is the charge after the free ATM withdrawals?,4,2,True,"Based on the provided passages, the charges after free ATM withdrawals depend on the product:
+
+* **Savings Accounts:** Subsequent ATM cash withdrawals beyond the free allowance incur a fee of ₹21 + 18% GST per transaction [2] (also noted as ₹21 + GST [3]).
+* **Credit Cards:** ATM cash advances incur a transaction fee of 2.5% of the withdrawn amount (minimum ₹300), plus immediate interest at 3.49% per month [1]."
+What is the minimum salary for a personal loan?,5,1,True,"Salaried applicants must have a minimum net monthly in-hand salary of ₹25,000 credited directly to their bank account [1] via bank transfer (IMPS/NEFT/RTGS), while cash or bearer cheque salary disbursements are strictly inadmissible [3]."
+What is the personal loan processing fee?,5,1,True,"The standard processing fee for personal loans is 1.5% of the gross sanctioned loan amount (or 1.5% of the sanctioned loan amount), subject to a minimum of ₹1,000 and a maximum of ₹15,000 [1, 2]. Additionally, Goods and Services Tax (GST) at 18% is applicable over and above the processing fee and is deducted upfront from the disbursed proceeds [2]."
+What is the foreclosure charge if I close my loan in 18 months?,5,1,True,"According to FinBase Personal Loan Policy Section 4.2, because the loan is closed prior to completing 24 months, the applicable foreclosure charge is 3% of the outstanding principal balance plus 18% GST [1]."
+What is the EMI bounce charge?,5,1,True,"The EMI bounce charge is ₹500 + GST [1], or specifically ₹500 + 18% GST per bounce occurrence [2]."
+Which documents are accepted for KYC?,6,1,True,"FinBase accepts 5 Officially Valid Documents (OVDs) for KYC:
+1. Aadhaar Card (Via UIDAI DigiLocker OTP or masked paper e-Aadhaar) [1] / Aadhaar Card [3].
+2. PAN Card (Mandatory for credit cards, personal loans, and deposits exceeding ₹50,000) [1] / PAN Card [3].
+3. Indian Passport (Must be valid and unexpired) [1] / Passport [3].
+4. Driving License (Smart card or verifiable DigiLocker document) [1] / Driving License [3].
+5. Voter ID Card (Issued by the Election Commission of India) [1] / Voter ID Card [3]."
+What do I need for Video KYC?,6,1,True,"To complete Video KYC verification, you need:
+- An original physical PAN card in hand (laminated original card; screenshots, photocopies, or digital scans on screens are strictly rejected) [1, 2, 3].
+- A blank white sheet of paper and a black or blue pen for live on-camera signature capture [1, 2].
+- A high-speed internet connection and active smartphone/laptop camera and microphone [1].
+- Device geolocation (GPS) enabled to verify physical presence within India during the video session [1, 2]."
+When does an account become dormant?,6,1,True,"An account becomes dormant after 24 continuous months of no customer transactions [1], [2]."
+Does FinBase offer a 30-year home loan?,none,,True,I couldn't find this information in the FinBase knowledge base.
+What is the interest rate on FinBase car loans?,none,,True,I couldn't find this information in the FinBase knowledge base.
+Does FinBase give education loans?,none,,True,I couldn't find this information in the FinBase knowledge base.

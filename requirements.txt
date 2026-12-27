@@ -1,0 +1,6 @@
+pymupdf
+chromadb
+tokenizers<1.0
+google-genai
+python-dotenv
+streamlit
