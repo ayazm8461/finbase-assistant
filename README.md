@@ -2,8 +2,8 @@
 
 A RAG chatbot that answers customer questions from six FinBase PDFs, shows its sources and says when it cannot find an answer.
 
-**Live app:** ADD_LINK
-**Video:** ADD_LINK
+**Live app:** (https://finbase-assistant-dv8sufmksjmbfe9vz8f9zc.streamlit.app/)
+**Video:**  (https://drive.google.com/file/d/1Di_NyOvc81KnPA7bjsKKgNhgWAm1Rmju/view?usp=drive_link)
 
 ## Architecture
 
